@@ -1,0 +1,131 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arduino - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- <style>
+        body{
+            background-color: aqua;
+        }
+    </style> -->
+</head>
+<body>
+     <!-- Header -->
+    <header>
+        <h1>Arduino</h1>
+        <p>Platform <i>Open-Source</i> untuk Elektronika dan Pemrograman</p>
+    </header>
+
+    <!-- Navigasi -->
+    <nav>
+        <a href="training.html">Home</a> |
+        <!-- <a href="#">Materi</a> | -->
+        <div class="dropdown">
+            <a href="#">Materi</a>
+            <div class="dropdown-content">
+                <a href="pengenalan.html">Pengenalan Arduino</a>
+                <a href="#">Instalasi Arduino IDE</a>
+                <a href="#">Digital Input Output</a>
+                <a href="#">Sensor</a>
+                <a href="#">Aktuator</a>
+                <a href="#">LCD</a>
+                <a href="#">Project Arduino</a>
+            </div>
+        </div> |
+        <a href="https://www.arduino.cc/">Tentang</a> |
+        <a href="#">Produk</a> |
+        <a href="kontak.html">FAQ</a>
+    </nav>
+
+    <hr>
+
+    <!-- Konten Utama -->
+    <main>
+        <section>
+            <h2>Apa itu Arduino?</h2>
+            <p><img src="Arduino.png" alt="Board Arduino", width="300px">
+            </p>
+            <p>
+                <b>Arduino</b> adalah platform <u>open-source</u> yang digunakan untuk membuat proyek elektronika.
+                Arduino terdiri dari papan mikrokontroler dan <i>software</i> (IDE) untuk menulis serta mengunggah program.
+            </p>
+        </section>
+
+        <section>
+            <h2>Keunggulan Arduino</h2>
+            <ul>
+                <li>Mudah digunakan untuk pemula</li>
+                <li>Open-source</li>
+                <li>Banyak komunitas dan tutorial</li>
+                <li>Harga terjangkau</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Cara Kerja</h2>
+            <p>Arduino bekerja dengan konsep sederhana: menerima input → memproses → menghasilkan output.</p>
+            <p>Mari kita bahas tahapannya 👇</p>
+
+            <div class="indent">
+                <h3>1. Input (Masukan)</h3>
+                <p>Arduino menerima data dari berbagai komponen, misalnya:</p>
+                <ul>
+                    <li>Sensor suhu</li>
+                    <li>Sensor jarak (HC-SR04)</li>
+                    <li>Tombol (push button)</li>
+                    <li>LDR (sensor cahaya)</li>
+                </ul>
+                <p>Input ini masuk melalui pin input (digital atau analog). <br>Contoh:</p>
+                <ul>
+                    <li>Tombol ditekan → Arduino menerima sinyal HIGH</li>
+                    <li>Sensor jarak mendeteksi objek → mengirim data jarak</li>
+                </ul>
+                <h3>2. Proses (Processing)</h3>
+                <p>Di dalam papan Arduino ada mikrokontroler (misalnya ATmega328 pada Arduino Uno). <br>Program ditulis di: <br>👉 <a href="https://www.arduino.cc/en/software/">Arduino IDE</a><br>Lalu program di-upload ke board melalui kabel USB. <br>Program biasanya punya dua bagian utama:</p>
+                <h4>Contoh Program</h4>
+                <pre class="code-box"><code>
+                void setup() {
+                // dijalankan sekali saat pertama kali nyala
+                }
+
+                void loop() {
+                // dijalankan berulang-ulang terus menerus
+                }
+                </code></pre>
+                <p>Arduino akan membaca input, lalu memproses sesuai logika yang kita buat.</p><br>
+                <h3>3. Output (Keluaran)</h3>
+                <p>Setelah diproses, Arduino mengirim sinyal ke perangkat output seperti:</p>
+                <ul>
+                    <li>LED menyala/mati</li>
+                    <li>Servo bergerak</li>
+                    <li>Buzzer berbunyi</li>
+                    <li>LCD menampilkan teks</li>
+                </ul>
+            </div>
+            <h2>Contoh Program Sederhana</h2>
+            <p>Menyalakan LED:</p><br>
+            <pre class="code-box"><code>
+                void setup() {
+                    pinMode(13, OUTPUT);
+                }
+                void loop() {
+                    digitalWrite(13, HIGH);
+                    delay(1000);
+                    digitalWrite(13, LOW);
+                    delay(1000);
+                }
+            </code></pre><br>
+            <p>Artinya:<br>LED menyala 1 detik, mati 1 detik, berulang terus.</p>
+
+        </section>
+    </main>
+
+    <hr>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Website Arduino Sederhana</p>
+    </footer>
+</body>
+</html>

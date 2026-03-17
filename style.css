@@ -1,0 +1,264 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+/* body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f9f9;
+    color: #333;
+    line-height: 1.6;
+
+} */
+body {
+    font-family: 'Times New Roman', Times, serif;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    font-size: 20px;
+
+    background-image: url("background.jpg"); /* nama file gambar */
+    /* backface-visibility:; */
+    background-size: cover;       /* gambar menutupi seluruh layar */
+    background-position: center;  /* posisi tengah */
+    background-repeat: no-repeat; /* tidak diulang */
+    background-attachment: fixed; /* efek tidak ikut scroll */
+}
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.7); /* lapisan putih transparan */
+    z-index: -1;
+}
+/* Header */
+header {
+    background-color: #00979D; /* warna khas Arduino */
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+header p {
+    font-size: 18px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+/* Navigasi */
+nav {
+    background-color: #006d70;
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+/* Dropdown */
+.dropdown {
+    display: inline-block;
+    position: inherit;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #444;
+    min-width: 180px;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 10px;
+}
+
+.dropdown:hover .dropdown-content {
+    display:grid;
+}
+
+/* Main */
+main {
+    padding: 30px;
+    max-width: 900px;
+    margin: auto;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+section h2 {
+    color: #00979D;
+    margin-bottom: 10px;
+}
+
+section h3 {
+    color: #066669;
+    /* margin-left: 20px; */
+    margin-bottom: 10px;
+}
+section h4 {
+    color: #0f1010;
+    /* margin-left: 20px; */
+    margin-bottom: 10px;
+}
+.indent{
+    margin-left: 20px;
+}
+/* Gambar */
+section img {
+    display: block;
+    margin: 10px auto;
+    border-radius: 10px;
+}
+
+/* List */
+ul {
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+ul li {
+    margin-bottom: 8px;
+}
+
+/* ol {
+    font-weight: bold;
+    margin-left: 20px;
+    margin-top: 10px;
+    font-size: 17px;
+}
+
+ol li {
+    margin-bottom: 8px;
+} */
+.code-box {
+    background-color: #24565f;
+    color: #c5e8d7;
+    padding: 20px;
+    border-radius: 20px;
+    border-style: double;
+    border-width: 15px;
+    overflow-x: auto;
+    font-family: Consolas, monospace;
+    font-size: 16px;
+
+    /* background-image: url("arduino_logo.png"); /* nama file gambar */
+    /* background-repeat: no-repeat;
+    background-position: right bottom;
+    background-size: 80px; */
+    background-image: 
+        url("arduino_logo.png"),
+        url("arduino_logo.png"),
+        url("arduino_logo.png"),
+        url("arduino_logo.png"),
+        url("arduino_logo.png"),
+        url("arduino_logo.png"),
+        url("arduino_logo.png"),
+        url("arduino_logo.png"),
+        url("arduino_logo.png");
+
+    background-repeat: no-repeat;
+
+    background-position:
+        10% 20%,
+        80% 15%,
+        30% 70%,
+        90% 80%,
+        60% 40%,
+        15% 85%,
+        70% 25%,
+        25% 60%,
+        50% 90%;
+
+    background-size:
+        40px,
+        60px,
+        50px,
+        45px,
+        55px,
+        35px,
+        70px,
+        85px,
+        65px;
+
+    opacity: 0.95;
+    background-blend-mode: soft-light;
+}
+
+form {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+    margin-top: 20px;
+}
+
+form p {
+    margin-bottom: 15px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+textarea {
+    resize: vertical;
+}
+
+button {
+    background-color: #00979D;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    margin-right: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #006d70;
+}
+
+/* Footer */
+footer {
+    background-color: #00979D;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}

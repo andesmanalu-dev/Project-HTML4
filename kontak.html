@@ -1,0 +1,81 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak Arduino</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>FAQ</h1>
+        <p>Silakan kirim pertanyaan Anda</p>
+    </header>
+    <nav>
+        <a href="training.html">Home</a> |
+        <div class="dropdown">
+            <a href="#">Materi</a>
+            <div class="dropdown-content">
+                <a href="pengenalan.html">Pengenalan Arduino</a>
+                <a href="#">Instalasi Arduino IDE</a>
+                <a href="#">Digital Input Output</a>
+                <a href="#">Sensor</a>
+                <a href="#">Aktuator</a>
+                <a href="#">LCD</a>
+                <a href="#">Project Arduino</a>
+            </div>
+        </div> |
+        <a href="https://www.arduino.cc/">Tentang</a> |
+        <a href="#">Produk</a> |
+        <a href="kontak.html">FAQ</a>
+    </nav>
+<hr>
+
+<main>
+
+    <section>
+        <h2>Masukan atau Pertanyaan</h2>
+        <p>Isi form berikut jika Anda ingin bertanya tentang Arduino.</p>
+        <form action="#" method="post"> 
+            <p>
+                <label>Nama Lengkap</label>
+                <input type="text" name="nama" placeholder="Masukkan nama Anda" required>
+            </p>
+            <p>
+                <label>Email</label>
+                <input type="email" name="email" placeholder="Masukkan email Anda" required>
+            </p>
+            <p>
+                <label>Subjek </label>
+                <!-- <input type="text" name="subjek" placeholder="Judul pesan"> -->
+                <select name="subjek" required>
+                    <option value="">Pilih subjek</option>
+                    <option value="pengenalan">Pengenalan Arduino</option>
+                    <option value="instalasi">Instalasi Arduino IDE</option>
+                    <option value="digital">Digital Input Output</option>
+                    <option value="sensor">Sensor</option>
+                    <option value="aktuator">Aktuator</option>
+                    <option value="lcd">LCD</option>
+                    <option value="project">Project Arduino</option>
+                    <option value="lainnya">Lainnya</option>
+                </select>
+            </p>
+            <p>
+                <label>Pesan</label>
+                <textarea name="pesan" rows="6" placeholder="Tulis pesan Anda"></textarea>
+            </p>
+            <p>
+                <button type="submit">Kirim Pesan</button>
+                <button type="reset">Reset</button>
+            </p>
+        </form>
+    </section>
+
+</main>
+
+<hr>
+
+<footer>
+    <p>&copy; 2026 Website Arduino Sederhana</p>
+</footer>
+</body>
+</html>
